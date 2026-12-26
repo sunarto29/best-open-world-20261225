@@ -1,8 +1,8 @@
 # Sundara Isles — The Lantern Road
 
 [![make.fun bounty](https://make.fun/badge/best-open-world-game-20261224-0000.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000)
-[![rank](https://make.fun/badge/best-open-world-game-20261224-0000/iik2/best-open-world-20261225/rank.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000)
-[![reward](https://make.fun/badge/best-open-world-game-20261224-0000/iik2/best-open-world-20261225/reward.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000)
+[![rank](https://make.fun/badge/best-open-world-game-20261224-0000/sunarto29/best-open-world-20261225/rank.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000)
+[![reward](https://make.fun/badge/best-open-world-game-20261224-0000/sunarto29/best-open-world-20261225/reward.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000)
 
 A complete, original open-world game that plays offline in a desktop browser
 from its own static files, built for the make.fun bounty
