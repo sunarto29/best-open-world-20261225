@@ -2,6 +2,7 @@
 // actually connect the towns, landmarks, quest givers and collectables.
 // Everything is placed by hand or by a seeded scatter so the island is the
 // same for every player and every screenshot.
+// Revision: lantern route order follows the road network west to east.
 
 export const WORLD = { w: 4200, h: 3000 };
 

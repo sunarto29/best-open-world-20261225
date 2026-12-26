@@ -1,3 +1,7 @@
+// Sundara Isles — The Lantern Road hand-in program.
+// Relight eight lanterns across five regions, on foot or by horse cart.
+// This entrypoint copies the static game and screenshots into the output
+// directory and writes the dossier the judge reads, nothing more.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
